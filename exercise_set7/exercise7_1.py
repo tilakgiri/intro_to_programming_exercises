@@ -34,3 +34,6 @@ print(cafe_website)
 # using join function which was introduced to us in classroom to save items in same line
 category = (", ".join(cafe_services))
 print(f"Services: {category}")
+
+
+# no AI has been used to write this code
