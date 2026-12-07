@@ -27,3 +27,11 @@ def magazine_serial_check(code):
         correct = False
 
     return correct
+
+# function for exercise 9_4
+def show_numbered_list(title, people):
+    a = 0
+    print(f"{title}")
+    for person in people:
+        a +=1
+        print(f"{a}. {person}")
