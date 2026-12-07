@@ -35,3 +35,19 @@ def show_numbered_list(title, people):
     for person in people:
         a +=1
         print(f"{a}. {person}")
+
+# functions for exercise 9_5
+def box_volume(width, height, depth):
+    volume = width * height * depth
+    volume = round(volume, 2)
+    return volume
+def ball_volume(radius):
+    import math
+    volume = (4 * math.pi * math.pow(radius, 3)) / 3
+    volume = round(volume, 2)
+    return volume
+def pipe_volume(radius, length):
+    import math
+    volume = (math.pi * math.pow(radius, 2)) * length
+    volume = round(volume, 2)
+    return volume
