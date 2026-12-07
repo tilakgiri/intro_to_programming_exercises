@@ -9,3 +9,21 @@ def show_personal_info():
 def count_seconds(hours, minutes, seconds):
     total = (hours * 60 * 60) + (minutes * 60) + seconds
     return total
+
+# function for exercise 9_3
+def magazine_serial_check(code):
+    correct = True
+    dash = code[4]
+    code = code.replace(code[4], "")
+    count = len(code)
+
+    if dash == "-":
+        correct = True
+    if count == 8:
+        correct = True
+    if code.isnumeric():
+        correct = True
+    else:
+        correct = False
+
+    return correct
