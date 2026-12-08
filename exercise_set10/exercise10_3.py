@@ -10,4 +10,5 @@ random_index = random.randint(0,quantity)
 
 wiseword = contents[random_index]
 
+print("Today's proverb:")
 print(wiseword)
